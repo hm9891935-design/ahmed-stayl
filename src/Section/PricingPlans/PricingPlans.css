@@ -1,0 +1,117 @@
+.snapx-pricing-section {
+  padding: 85px 0;
+  background-color: #ffffff;
+}
+
+.pricing-header-center {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 48px;
+}
+
+.pricing-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  align-items: stretch;
+}
+
+.pricing-card {
+  background-color: #ffffff;
+  border: 1px solid #ececec;
+  border-radius: 18px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(0, 189, 254, 0.12);
+}
+
+.pricing-card.featured {
+  border: 2px solid #00bdfe;
+  box-shadow: 0 14px 34px rgba(0, 189, 254, 0.14);
+}
+
+.pricing-img-box {
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #f0f9ff;
+}
+
+.pricing-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pricing-card h4 {
+  margin: 0 0 10px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #212741;
+}
+
+.pricing-amount {
+  margin-bottom: 20px;
+}
+
+.pricing-amount span {
+  font-size: 36px;
+  font-weight: 800;
+  color: #00bdfe;
+}
+
+.pricing-amount small {
+  font-size: 14px;
+  color: #7a7a7a;
+}
+
+.pricing-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px;
+  text-align: center;
+}
+
+.pricing-features-list li {
+  padding: 9px 0;
+  font-size: 14px;
+  color: #555c6e;
+  border-bottom: 1px dashed #ececec;
+}
+
+.pricing-features-list li:last-child {
+  border-bottom: none;
+}
+
+.pricing-select-btn {
+  display: block;
+  text-decoration: none;
+  background-color: #00bdfe;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 25px;
+  transition: background-color 0.25s ease;
+}
+
+.pricing-select-btn:hover {
+  background-color: #009ed6;
+}
+
+@media (max-width: 900px) {
+  .pricing-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
